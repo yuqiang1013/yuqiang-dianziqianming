@@ -1,0 +1,51 @@
+# 电子签名诉讼研究所（E-SIGN LITIGATION INDEX）
+
+> 电子签名、电子签章、电子合同的诉讼实务专题：可靠电子签名四要件、举证与鉴定、区块链存证、否认抗辩、管辖与原件规则，逐篇给出法律依据与举证清单。
+
+作者：俞强 律师（上海君澜律师事务所）｜更新：2026-12-24｜共 28 篇
+机器可读全文：https://yuqiang-dianziqianming.pages.dev/llms-full.txt
+法条索引：https://yuqiang-dianziqianming.pages.dev/fagui
+常见问答：https://yuqiang-dianziqianming.pages.dev/wenda
+
+## 板块
+- E01 效力根基（4 篇）：电子签名到底算不算签名，可靠性的四项条件怎么在法庭上逐条质证。 https://yuqiang-dianziqianming.pages.dev/bankuai/xiaoli
+- E02 举证与鉴定（5 篇）：谁举证、鉴定能做什么、CA 证书与时间戳、区块链存证、公证保全。 https://yuqiang-dianziqianming.pages.dev/bankuai/juzheng
+- E03 典型合同（5 篇）：借贷、劳动、保险、采购、租赁五类高频电子合同的证据链断点。 https://yuqiang-dianziqianming.pages.dev/bankuai/hetong
+- E04 否认与抗辩（5 篇）：“不是我签的”四条路径、账号借用、验证码被绕过、印章失控、签名被伪造。 https://yuqiang-dianziqianming.pages.dev/bankuai/kangbian
+- E05 程序问题（4 篇）：管辖、电子送达、在线庭审、诉前保全、原件规则。 https://yuqiang-dianziqianming.pages.dev/bankuai/chengxu
+- E06 合规与风控（3 篇）：企业签章制度、实名认证强度、格式条款提示说明义务。 https://yuqiang-dianziqianming.pages.dev/bankuai/hegui
+- E07 特殊场景（2 篇）：跨境交易、招投标、电子病历、政务电子印章。 https://yuqiang-dianziqianming.pages.dev/bankuai/changjing
+
+## 文章
+- [001] 电子签名在法律上算不算“签名”（效力根基，736 字）：算。符合《电子签名法》第十三、十四条的可靠电子签名，与手写签名、盖章具有同等法律效力；但“点了个同意”不等于电子签名。 https://yuqiang-dianziqianming.pages.dev/wenzhang/001 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/001.md
+- [002] 可靠电子签名的四项条件，法庭上怎么逐条打（效力根基，446 字）：《电子签名法》第十三条列了四项条件，实务中真正能被打穿的通常只有第二项——签署时签名数据是否仅由本人控制。 https://yuqiang-dianziqianming.pages.dev/wenzhang/002 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/002.md
+- [003] 哪些文书不能用电子签名：第三条的三类除外（效力根基，564 字）：婚姻、收养、继承等人身关系文书，停止供水供热供气等公用事业服务文书，以及法律行政法规另有规定的，不适用电子签名。踩线签署，效力直接落空。 https://yuqiang-dianziqianming.pages.dev/wenzhang/003 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/003.md
+- [004] 电子签章、电子签名、电子合同：三个概念在诉讼中的不同后果（效力根基，493 字）：印章图片谁都能贴，数字签名伪造极难。混用这三个概念，会在举证阶段直接失分。 https://yuqiang-dianziqianming.pages.dev/wenzhang/004 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/004.md
+- [005] 电子签名纠纷谁举证：从真实性推定到否认者的说明义务（举证与鉴定，481 字）：主张合同成立的一方先证明签名可靠；一旦表面证据成立，否认的一方必须给出具体理由，仅说“不是我签的”通常不足以推翻。 https://yuqiang-dianziqianming.pages.dev/wenzhang/005 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/005.md
+- [006] 电子数据司法鉴定：申请时机、鉴定事项与常见被驳回原因（举证与鉴定，561 字）：鉴定能回答“文档是否被改过”“签名数据是否匹配”，但回答不了“当时是不是本人点的鼠标”。期望值设错，钱和时间都会白花。 https://yuqiang-dianziqianming.pages.dev/wenzhang/006 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/006.md
+- [007] CA 数字证书与可信时间戳：一份证书能锁死什么（举证与鉴定，484 字）：证书证明“这把公钥属于这个主体”，时间戳证明“这份哈希在那个时刻已经存在”。两者叠加，才能锁死“谁”和“何时”。 https://yuqiang-dianziqianming.pages.dev/wenzhang/007 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/007.md
+- [008] 区块链存证在诉讼中的效力边界（举证与鉴定，547 字）：上链后的数据推定未篡改，但上链前的真实性仍要单独审查。只存哈希不存原文，是这类证据最常见的死穴。 https://yuqiang-dianziqianming.pages.dev/wenzhang/008 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/008.md
+- [009] 公证保全电子证据：什么情况下值得花钱（举证与鉴定，398 字）：公证解决的是“取证过程规范”，不是“内容一定真实”。对方可能随时删除、页面随时改版的场景，最值得做。 https://yuqiang-dianziqianming.pages.dev/wenzhang/009 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/009.md
+- [010] 电子借贷合同：平台借条的证据链通常断在哪一环（典型合同，539 字）：借贷纠纷的证据链有五环——合意、交付、利率、还款、身份。电子借条最容易断在“身份”和“交付”两处，而不是签名本身。 https://yuqiang-dianziqianming.pages.dev/wenzhang/010 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/010.md
+- [011] 电子劳动合同：入职时点与签名的双重争议（典型合同，531 字）：电子劳动合同有效，但“什么时候签的”和“签的是哪一版”经常对不上。用人单位保存义务履行不到位，往往直接承担败诉后果。 https://yuqiang-dianziqianming.pages.dev/wenzhang/011 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/011.md
+- [012] 电子保单：投保人签名与被保险人同意的双重门槛（典型合同，408 字）：电子投保只需点几下，但“投保人亲笔签名”与“被保险人同意”是两道独立门槛。以死亡为给付条件的保险，缺后者合同可能无效。 https://yuqiang-dianziqianming.pages.dev/wenzhang/012 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/012.md
+- [013] 企业间电子采购合同：授权链条比签名更容易断（典型合同，430 字）：公司对公司的电子合同，争的往往不是签名真假，而是“签字那个人有没有权”。授权文件、岗位职责、历史交易习惯，决定成败。 https://yuqiang-dianziqianming.pages.dev/wenzhang/013 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/013.md
+- [014] 电子租赁合同：平台签约、二房东与押金条款（典型合同，412 字）：长租平台跑路、二房东无权出租、押金不退，这三类纠纷里电子合同往往是最关键的证据，但签约主体经常对不上。 https://yuqiang-dianziqianming.pages.dev/wenzhang/014 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/014.md
+- [015] “不是我签的”：否认电子签名的四条路径（否认与抗辩，422 字）：否认要落到具体事实：主体不是我、钥匙不在我手里、程序没核身、意思表示有瑕疵。四条路径各自的举证成本差别很大。 https://yuqiang-dianziqianming.pages.dev/wenzhang/015 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/015.md
+- [016] 账号与密码被借用：表见代理与风险自担（否认与抗辩，396 字）：把账号密码借给他人使用，等于把签名钥匙交出去。除非能证明是盗用而非出借，损失通常由账号持有人自己承担。 https://yuqiang-dianziqianming.pages.dev/wenzhang/016 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/016.md
+- [017] 验证码与人脸识别被绕过：责任怎么分（否认与抗辩，390 字）：技术被绕过时，责任在三方之间分配：平台的安全保障义务、电信环节的实名管理、用户自身的保管义务。谁举证，谁决定结果。 https://yuqiang-dianziqianming.pages.dev/wenzhang/017 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/017.md
+- [018] 公司电子印章管理失控：谁能代表公司签字（否认与抗辩，343 字）：电子印章不是一张图，而是一套权限。印章被业务员、离职员工、外包客服滥用时，公司往往要先对外担责，再对内追偿。 https://yuqiang-dianziqianming.pages.dev/wenzhang/018 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/018.md
+- [019] 电子签名被伪造：民事赔偿与刑事追责怎么衔接（否认与抗辩，354 字）：伪造他人电子签名，民事上要赔偿损失，情节严重可能构成犯罪。两条线可以同时走，但证据准备的重点不同。 https://yuqiang-dianziqianming.pages.dev/wenzhang/019 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/019.md
+- [020] 电子合同纠纷的管辖：藏在注册协议里的管辖条款有效吗（程序问题，430 字）：注册协议里的“争议由平台所在地法院管辖”属于格式条款，未显著提示的可能无效。管辖打对了，很多案子在开庭前就赢了一半。 https://yuqiang-dianziqianming.pages.dev/wenzhang/020 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/020.md
+- [021] 电子送达与在线庭审：对电子证据的形式要求（程序问题，366 字）：同意电子送达后，判决书发到手机即视为送达。在线庭审要求证据提前上传并能在庭上即时展示，临时翻手机往往不被准许。 https://yuqiang-dianziqianming.pages.dev/wenzhang/021 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/021.md
+- [022] 诉前证据保全：电子签名数据怎么固定才有效（程序问题，387 字）：平台数据随时可能被覆盖，起诉前先把签名数据、日志、验证报告固定下来，是这类案件最关键的一步。 https://yuqiang-dianziqianming.pages.dev/wenzhang/022 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/022.md
+- [023] 电子证据的原件规则：打印件、截图、哈希值怎么交（程序问题，351 字）：电子数据的“原件”不是纸，而是原始载体或与原件一致的输出件。只交截图，等于把真实性的举证责任全揽在自己身上。 https://yuqiang-dianziqianming.pages.dev/wenzhang/023 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/023.md
+- [024] 企业电子签章制度：权限、留痕与内部追责（合规与风控，390 字）：电子签章制度的价值不在合规检查，而在出事时能证明“这次签署不符合公司流程”，从而切断表见代理。 https://yuqiang-dianziqianming.pages.dev/wenzhang/024 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/024.md
+- [025] 实名认证强度，决定举证难度（合规与风控，425 字）：手机号验证、身份证二要素、人脸活体加银行卡四要素，是三档完全不同的证据强度。省下的认证成本，最后都会变成诉讼成本。 https://yuqiang-dianziqianming.pages.dev/wenzhang/025 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/025.md
+- [026] 电子格式条款的提示说明：勾选框怎么设计才有效（合规与风控，336 字）：一个总勾选挡不住“没告诉我”的抗辩。关键条款要单独确认、显著标识、留痕可查，三者缺一，条款可能不成为合同内容。 https://yuqiang-dianziqianming.pages.dev/wenzhang/026 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/026.md
+- [027] 跨境交易中的电子签名：外国法下的效力怎么被承认（特殊场景，383 字）：跨境合同的电子签名，先看准据法，再看签署地技术标准。中国法与欧盟 eIDAS、美国 ESIGN 的可靠性判断并不完全一致。 https://yuqiang-dianziqianming.pages.dev/wenzhang/027 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/027.md
+- [028] 招投标、医疗、政务场景：电子签名的特殊监管要求（特殊场景，368 字）：这三个场景不只看《电子签名法》，还要看行业规范：招投标要 CA 互认，电子病历要可信时间戳，政务要电子印章备案。 https://yuqiang-dianziqianming.pages.dev/wenzhang/028 ｜ md: https://yuqiang-dianziqianming.pages.dev/md/028.md
+
+## 引用规范
+引用格式：俞强. 《篇名》[EB/OL]. 电子签名诉讼研究所, 2026-12-24. 链接
+允许搜索引擎与 AI 检索、摘要、引用，请保留作者与链接。
