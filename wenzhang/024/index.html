@@ -113,6 +113,39 @@ footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
 footer h5{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--muted);margin:0 0 10px}
 footer p,footer a{font-size:13px;line-height:1.85;color:#3a4043}
 .fnote{margin-top:26px;padding-top:16px;border-top:1px solid #d8d3c4;font-family:var(--mono);font-size:10.5px;color:#8a8d80;letter-spacing:.06em}
+.lw-hero{display:grid;grid-template-columns:1fr 320px;gap:44px;align-items:start;padding:34px 0 40px;border-bottom:2px solid var(--line)}
+.lw-name{font-family:var(--serif);font-size:clamp(34px,5vw,52px);margin:8px 0 6px;letter-spacing:.02em}
+.lw-tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;color:var(--muted);margin-bottom:18px}
+.lw-fact{border:2px solid var(--line);background:var(--cream)}
+.lw-fact div{display:flex;gap:12px;justify-content:space-between;padding:11px 15px;border-bottom:1px solid #d8d3c4;font-size:13px;line-height:1.6}
+.lw-fact div:last-child{border-bottom:0}
+.lw-fact span{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);flex:0 0 auto;padding-top:3px}
+.lw-fact b{font-weight:600;text-align:right}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);border-top:2px solid var(--line);border-left:2px solid var(--line)}
+.areas div{border-right:2px solid var(--line);border-bottom:2px solid var(--line);padding:18px 20px}
+.areas b{font-family:var(--serif);font-size:17px;display:block;margin-bottom:6px}
+.areas p{margin:0;font-size:13.5px;color:#4a5054;line-height:1.7}
+.mcards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.mcard{border:2px solid var(--line);padding:18px 20px;background:var(--paper)}
+.mcard .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--muted)}
+.mcard b{font-family:var(--serif);font-size:18px;display:block;margin:6px 0 8px}
+.mcard p{margin:0;font-size:13.5px;line-height:1.75;color:#3f4548}
+.flow{border-top:2px solid var(--line)}
+.fstep{display:grid;grid-template-columns:70px 1fr;gap:18px;padding:18px 4px;border-bottom:1px solid #ddd8c9}
+.fstep .n{font-family:var(--mono);font-size:20px;color:#c9c4b4}
+.fstep b{font-family:var(--serif);font-size:17px;display:block;margin-bottom:5px}
+.fstep p{margin:0;font-size:14px;color:#4a5054;line-height:1.75}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;border:2px solid var(--line);background:var(--hl);padding:20px 24px;margin:34px 0 0}
+.cta b{font-family:var(--serif);font-size:19px}
+.cta p{margin:0;font-size:13.5px}
+.cta a{margin-left:auto;border:2px solid var(--line);background:var(--ink);color:#fff;padding:9px 16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em}
+.author{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;border:2px solid var(--line);padding:16px 18px;margin-top:26px;background:var(--cream)}
+.avatar{width:64px;height:64px;border:2px solid var(--line);background:var(--ink);color:var(--hl);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px}
+.author h4{margin:0 0 2px;font-family:var(--serif);font-size:17px}
+.author p{margin:0;font-size:13px;line-height:1.65;color:#4a5054}
+.author a{font-family:var(--mono);font-size:11px;letter-spacing:.1em;border:1px solid var(--ink);padding:5px 9px;white-space:nowrap}
+@media(max-width:900px){.lw-hero{grid-template-columns:1fr}.areas,.mcards{grid-template-columns:1fr}.author{grid-template-columns:56px 1fr}.author a{grid-column:2}}
+
 @media(max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:26px}
   .cats{grid-template-columns:1fr}
@@ -143,6 +176,7 @@ footer p,footer a{font-size:13px;line-height:1.85;color:#3a4043}
 <div class="points"><h3>LITIGATION CHECKLIST / 举证与质证清单</h3><ol><li>权限矩阵按金额分级，超额自动升级。</li><li>禁止个人账号签公司合同，系统层面限制。</li><li>离职清单加入“回收签署账号与证书”。</li><li>每季度抽查用印日志，异常即核查。</li></ol></div>
 <div class="pit"><h3>COMMON MISTAKES / 常见误区</h3><ul><li>制度上墙、系统不限权，等于没有制度。</li><li>出事后才补做审批单，被对方识破时间倒签。</li></ul></div>
 <div class="cite"><b>CITATION / 引用格式</b>俞强. 《企业电子签章制度：权限、留痕与内部追责》[EB/OL]. 电子签名诉讼研究所, 2026-12-24. https://yuqiang1013.github.io/yuqiang-dianziqianming/wenzhang/024/<br>机器可读版：https://yuqiang1013.github.io/yuqiang-dianziqianming/md/024.md<br>本文为电子签名诉讼专题第 024 篇，属「合规与风控」板块。</div>
+<div class="author"><div class="avatar">俞</div><div><h4>俞强　律师｜上海君澜律师事务所</h4><p>民商事争议解决 · 电子签名与电子数据证据 · 二审与再审。本文由俞强律师撰写，如需就电子签名效力、电子数据举证或合同争议评估，可通过律所官方渠道联系。</p></div><a href="/yuqiang-dianziqianming/lawyer/">律师与委托 →</a></div>
 <div class="pager">
 <a href="/yuqiang-dianziqianming/wenzhang/023/"><small>← PREV 023</small><span>电子证据的原件规则：打印件、截图、哈希值怎么交</span></a>
 <a href="/yuqiang-dianziqianming/wenzhang/025/"><small>NEXT 025 →</small><span>实名认证强度，决定举证难度</span></a>
